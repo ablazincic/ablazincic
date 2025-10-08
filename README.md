@@ -1,14 +1,9 @@
 <h1 align="center">Hi 👋, I'm Antonio</h1>
-<h3 align="center">A computer technician
+<h3 align="center">Studying at Tehničko Veleučilište u Zagrebu
 </h3>
-
-- 🔭 I’m currently working on my **Portfolio**
 
 - 🌱 I’m currently learning : **CCNA Certificate, Azure Fundamentals**
 
-- 👨‍💻 All of my projects are available at [-]
-
-- 📫 How to reach me : **via instagram or e-mail.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
