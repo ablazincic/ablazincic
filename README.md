@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Antonio</h1>
-<h3 align="center">Studying at Tehničko Veleučilište u Zagrebu
+<h3 align="center">🎓 Studying Organization and Office Informatization at Tehničko veleučilište u Zagrebu
 </h3>
 
 - 🌱 I’m currently learning : **CCNA Certificate, Azure Fundamentals**
