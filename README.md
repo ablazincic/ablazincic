@@ -13,8 +13,6 @@
 
 - 🎓 Studying **Organization and Office Informatization** at Tehničko veleučilište u Zagrebu (TVZ)
 - 🍏 Working at **iStyle Croatia** (Apple Authorized Service Provider), diagnosing and servicing Apple devices
-- 💻 Enjoy writing **C++** and building **desktop applications**
-- 🌐 Interested in networking, running a small MikroTik home lab
 - 🌱 Currently learning: **CCNA, Azure Fundamentals**
 - 📍 Sisak / Zagreb, Croatia
 
