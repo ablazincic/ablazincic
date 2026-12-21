@@ -23,7 +23,6 @@
 | Project | Description | Tech |
 |---|---|---|
 | [**cpp-kolokviji**](https://github.com/ablazincic/cpp-kolokviji) · [live](https://ablazincic.github.io/cpp-kolokviji/) | Web page for practising C++ code the way it's written on paper exams | HTML, CSS, JS |
-| [**ScrewApp**](https://github.com/ablazincic/ScrewApp) | Desktop app for managing and organizing screw storage | C#, WPF |
 | [**ZR_Banka**](https://github.com/ablazincic/ZR_Banka) | Final high-school project: loan amortization plan calculator | C# |
 | [**portfolio**](https://github.com/ablazincic/portfolio) · [live](https://ablazincic.github.io/portfolio/) | Personal portfolio website | HTML, CSS |
 
